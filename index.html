@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Dispositivos - Raspberry Pi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Controle de Dispositivos</h1>
+            <p>Controle remoto via Raspberry Pi</p>
+        </header>
+        
+        <main>
+            <div class="control-panel">
+                <div class="status-indicator">
+                    <div class="led" id="statusLed"></div>
+                    <span id="statusText">Desconectado</span>
+                </div>
+                
+                <div class="button-group">
+                    <button id="ligarBtn" class="btn btn-ligar">
+                        <span class="btn-icon">💡</span>
+                        Ligar
+                    </button>
+                    
+                    <button id="desligarBtn" class="btn btn-desligar">
+                        <span class="btn-icon">🔴</span>
+                        Desligar
+                    </button>
+                </div>
+                
+                <div class="connection-info">
+                    <label for="piUrl">URL do Raspberry Pi:</label>
+                    <input type="text" id="piUrl" placeholder="http://192.168.1.100:8080" value="http://192.168.1.100:8080">
+                </div>
+            </div>
+            
+            <div class="log-container">
+                <h3>Log de Atividades</h3>
+                <div id="logArea" class="log-area"></div>
+                <button id="clearLogBtn" class="btn btn-secondary">Limpar Log</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Projeto de Controle IoT - GitHub Pages</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
